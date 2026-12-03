@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Discover Tunisia</string>
+
+    <!-- Main screen -->
+    <string name="discover_tunisia">Discover Tunisia</string>
+    <string name="favorites">Favorites</string>
+    <string name="explore_tunisia">Explore the beauty of Tunisia</string>
+    <string name="my_itinerary">My Itinerary</string>
+    <string name="search_destination">Search for a destination…</string>
+    <string name="explore_category">Explore by category</string>
+    <string name="beaches">Beaches</string>
+    <string name="history">History</string>
+    <string name="nature">Nature</string>
+    <string name="popular_destinations">Popular destinations</string>
+
+    <!-- Destinations -->
+    <string name="sidi_bou_said">Sidi Bou Said</string>
+    <string name="djerba">Djerba</string>
+    <string name="el_jem">El Jem</string>
+    <string name="tozeur">Tozeur</string>
+    <string name="kairouan">Kairouan</string>
+    <string name="mahdia">Mahdia</string>
+    <string name="sbeitla">Sbeitla</string>
+
+    <!-- Destination details -->
+    <string name="back">← Back</string>
+    <string name="destination_image">Destination image</string>
+    <string name="destination_name">Destination Name</string>
+    <string name="governorate">Governorate</string>
+    <string name="add_favorites">♡ Add to Favorites</string>
+    <string name="view_map">🗺 View on Map</string>
+    <string name="about_destination">About this destination</string>
+    <string name="destination_description">Destination description</string>
+    <string name="added_to_favorites">♥ Added to Favorites</string>
+
+    <!-- Favorites -->
+    <string name="my_favorites">My Favorites ♥</string>
+    <string name="no_favorites">No favorite destinations yet.</string>
+    <string name="remove">Remove</string>
+
+    <!-- Itinerary -->
+    <string name="travel_itinerary">My Travel Itinerary</string>
+    <string name="choose_destinations">Choose the destinations you want to visit in Tunisia.</string>
+    <string name="select_destinations">Select your destinations</string>
+    <string name="save_itinerary">Save My Itinerary</string>
+    <string name="no_itinerary">No itinerary saved yet.</string>
+</resources>
